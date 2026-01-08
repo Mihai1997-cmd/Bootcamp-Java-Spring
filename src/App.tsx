@@ -7,10 +7,12 @@ import About from './components/About';
 import Enrollment from './components/Enrollment';
 import LeadForm from './components/LeadForm';
 import Curriculum from "./components/Curriculum.tsx";
+import Header from "./components/Header.tsx";
 
 function App() {
     return (
-        <div className="min-h-screen bg-white">
+        <div className="min-h-screen bg-paper text-gray-900">
+            <Header/>
             <Hero/>
             <Problem/>
             <Program/>
